@@ -1,119 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
-  <title id="title">DevBrightly — product-minded developer</title>
-  <desc id="desc">A dark technical banner featuring the DevBrightly name and a terminal panel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Bright — developer and builder</title>
+  <desc id="desc">A minimal dark banner centered around the name Bright.</desc>
 
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070A12"/>
-      <stop offset="52%" stop-color="#0E1424"/>
-      <stop offset="100%" stop-color="#16102C"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#0D1220"/>
+      <stop offset="100%" stop-color="#161027"/>
+    </linearGradient>
+
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#E9EDF8"/>
+      <stop offset="100%" stop-color="#9AA8CA"/>
     </linearGradient>
 
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4DE1FF"/>
-      <stop offset="48%" stop-color="#8B7CFF"/>
+      <stop offset="0%" stop-color="#50E3FF"/>
+      <stop offset="50%" stop-color="#8B7CFF"/>
       <stop offset="100%" stop-color="#FF72C8"/>
     </linearGradient>
 
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.3"/>
+    <radialGradient id="aura">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#8B7CFF" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.028"/>
     </pattern>
 
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
     <clipPath id="frame">
-      <rect width="1400" height="360" rx="28"/>
+      <rect width="1600" height="420" rx="32"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1400" height="360" fill="url(#bg)"/>
-    <rect width="1400" height="360" fill="url(#grid)"/>
-    <circle cx="1120" cy="80" r="280" fill="url(#glow)"/>
-    <circle cx="1320" cy="330" r="220" fill="#4DE1FF" opacity="0.045"/>
+    <rect width="1600" height="420" fill="url(#background)"/>
+    <rect width="1600" height="420" fill="url(#grid)"/>
+    <circle cx="1330" cy="205" r="390" fill="url(#aura)"/>
 
-    <rect x="72" y="65" width="10" height="10" rx="2" fill="url(#accent)"/>
-    <text x="98" y="76"
-          fill="#8D99B5"
-          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-          font-size="14"
-          font-weight="600"
-          letter-spacing="2.6">
-      PRODUCT-MINDED DEVELOPER
-    </text>
-
-    <text x="68" y="202"
-          fill="#F8FAFF"
-          font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
-          font-size="96"
-          font-weight="800"
-          letter-spacing="-4">
-      Dev<tspan fill="url(#accent)">Brightly</tspan>
-    </text>
-
-    <text x="74" y="251"
-          fill="#CBD4E8"
-          font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
-          font-size="23">
-      Building clear, reliable software across the stack.
-    </text>
-
-    <rect x="74" y="282" width="420" height="3" rx="1.5" fill="url(#accent)"/>
-
-    <text x="74" y="320"
-          fill="#75819D"
-          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-          font-size="14"
-          letter-spacing="2.1">
-      WEB   /   DESKTOP   /   REAL-TIME
-    </text>
-
-    <g transform="translate(1010 86)">
-      <rect width="310" height="190" rx="16"
-            fill="#FFFFFF" fill-opacity="0.035"
-            stroke="#FFFFFF" stroke-opacity="0.11"/>
-
-      <circle cx="24" cy="25" r="5" fill="#FF6B7A"/>
-      <circle cx="42" cy="25" r="5" fill="#F4C95D"/>
-      <circle cx="60" cy="25" r="5" fill="#62D9A2"/>
-      <line x1="1" y1="45" x2="309" y2="45" stroke="#FFFFFF" stroke-opacity="0.08"/>
-
-      <text x="24" y="77"
-            fill="#75819D"
-            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-            font-size="15">
-        ~/devbrightly
-      </text>
-
-      <text x="24" y="111"
-            fill="#E9EEF9"
-            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-            font-size="15">
-        <tspan fill="#8B7CFF">$</tspan> build useful software
-      </text>
-
-      <text x="24" y="145"
-            fill="#929EB8"
-            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-            font-size="14">
-        interfaces · systems · products
-      </text>
-
-      <text x="24" y="175"
-            fill="#62D9A2"
-            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-            font-size="14">
-        tests:ok  docs:ok  shipping:yes
-      </text>
-
-      <rect x="269" y="160" width="10" height="19" rx="1"
-            fill="#4DE1FF" opacity="0.8"/>
+    <g fill="none" stroke="#FFFFFF">
+      <circle cx="1330" cy="205" r="86" stroke-opacity="0.17"/>
+      <circle cx="1330" cy="205" r="154" stroke-opacity="0.10"/>
+      <circle cx="1330" cy="205" r="236" stroke-opacity="0.06" stroke-dasharray="3 11"/>
     </g>
 
-    <rect x="1" y="1" width="1398" height="358" rx="27"
-          fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="1330" cy="205" r="24" fill="url(#accent)" opacity="0.35" filter="url(#softGlow)"/>
+    <circle cx="1330" cy="205" r="10" fill="url(#accent)"/>
+    <circle cx="1180" cy="104" r="5" fill="#50E3FF" opacity="0.9"/>
+    <circle cx="1442" cy="307" r="4" fill="#FF72C8" opacity="0.9"/>
+
+    <rect x="92" y="73" width="8" height="8" rx="2" fill="url(#accent)"/>
+    <text x="114" y="82"
+          fill="#7F8AA6"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="13"
+          font-weight="600"
+          letter-spacing="2.7">
+      DEVELOPER / BUILDER / SYSTEMS THINKER
+    </text>
+
+    <text x="84" y="257"
+          fill="url(#name)"
+          font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="152"
+          font-weight="800"
+          letter-spacing="-9">
+      BRIGHT<tspan fill="url(#accent)">.</tspan>
+    </text>
+
+    <text x="91" y="307"
+          fill="#AAB4CA"
+          font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="21">
+      Building useful software for the web, desktop, and real time.
+    </text>
+
+    <rect x="92" y="345" width="430" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="92" y="383"
+          fill="#68748E"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="13"
+          letter-spacing="2.2">
+      @DEVBrightly
+    </text>
   </g>
+
+  <rect x="1" y="1" width="1598" height="418" rx="31"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
 </svg>

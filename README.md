@@ -1,46 +1,33 @@
 <div align="center">
-<img src="./assets/banner.svg" alt="" width="100%" />
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+  <img src="./assets/banner.svg" alt="DEVBRIGHTLY" width="100%" />
 </div>
 
-### I build products, not demos.
+### Hello.
 
-I turn rough ideas into software people can actually run. My work spans
-local-first desktop tools, real-time web applications, and on-chain systems.
+I'm a developer exploring web, desktop, and on-chain systems.
+I use GitHub to build in public, test ideas, and turn projects into tools
+other people can actually run.
 
-I care about clear interfaces, reliable foundations, and documentation that
-makes a project easy to use and contribute to.
+## What I'm building
 
-———
+- **[Omarchy Daily Hub](https://github.com/DevBrightly/omarchy-daily-hub)**  
+  A local-first productivity panel for the Omarchy desktop.
 
-## Selected work
+- **[Escrow de Código](https://github.com/DevBrightly/escrow-de-codigo)**  
+  An experimental SPL-token escrow with Rust and a typed TypeScript client.
 
-| Project | What it does | Built with |
-|---|---|---|
-| Omarchy Daily Hub (https://github.com/DevBrightly/omarchy-daily-hub) | A local-first productivity panel bringing priorities, focus sessions, reminders, and day progress into one place. | QML · JavaScript · CI |
-| Escrow de Código (https://github.com/DevBrightly/escrow-de-codigo) | An experimental SPL-token escrow with strict account validation, Rust integration tests, and a typed TypeScript client. | Rust · Solana · TypeScript |
-| Atlas UI (https://github.com/DevBrightly/atlas-ui) | A token-driven React design system organized as a pnpm monorepo with a component playground. | TypeScript · React · Turborepo |
+- **[Atlas UI](https://github.com/DevBrightly/atlas-ui)**  
+  A token-driven React design system with a component playground.
 
-## What I care about
+### Tools I use
 
-- Software with a clear purpose and a low-friction install path
-- Explicit security boundaries and meaningful automated tests
-- Interfaces that stay simple under real-world complexity
-- Documentation that respects the reader’s time
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=ts,react,nodejs,rust,solidity,qt,sqlite&theme=dark&perline=7"
+    alt="TypeScript, React, Node.js, Rust, Solidity, Qt/QML, and SQLite"
+  />
+</p>
 
-## Toolbox
+## Current focus
 
-TypeScript · React · Node.js · Rust · Solana · QML · SQLite
-
-———
-<div align="center">
-  <sub>Building useful things, one release at a time.</sub>
-</div>
+I'm working toward a stable release of Omarchy Daily Hub and more open-source work.

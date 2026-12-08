@@ -30,4 +30,4 @@ other people can actually run.
 
 ## Current focus
 
-I'm working toward a stable release of Omarchy Daily Hub and more open-source work.
+I'm working toward a stable release of Omarchy Daily Hub, RepoWright, and more open-source work.

@@ -61,8 +61,8 @@ before deletion.
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=ts,react,nodejs,rust,solidity,qt,sqlite&theme=dark&perline=7"
-    alt="TypeScript, React, Node.js, Rust, Solidity, Qt/QML, and SQLite"
+    src="https://skillicons.dev/icons?i=ts,react,nodejs,rust,kotlin,solidity,qt,sqlite&theme=dark&perline=8"
+    alt="TypeScript, React, Node.js, Rust, Kotlin, Solidity, Qt/QML, and SQLite"
   />
 </p>
 
